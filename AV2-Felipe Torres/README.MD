@@ -1,27 +1,60 @@
-----------------------------------------AV2 Wagner-----------------------------------
+Estrutura do Projeto
 
-esse é um arquivo README teste só pra criar o costume de fazer
-A1 até A6 são as atividades que supostamente não eram necessárias terem Try-Except
-porém, eu coloquei na maioria pra criar o costume pra fazer na prova e o professor
-não querer quebrar meu código kkkkkk
-já as que vão de TE1 até TE4 são as atividades que requeriam o Try-Except
-enfim lista das atividades:
+ATV1.py → Verificação de login simples
 
-A1 = Recebe email e senha como parâmetros e retorna True se ambos forem iguais a 'admin'. Caso contrário, retorna False.
+ATV2.py → Cálculo de desconto de 10%
 
-A2 = Recebe o preço de um produto e aplica um desconto de 10%, retornando o valor com desconto aplicado.
+ATV3.py → Verificação de valor de ação
 
-A3 = Em funcoes_bolsa.py: há uma função que verifica se o valor de uma ação é caro (acima de 150.99) ou barato (igual ou abaixo desse valor).
-Em main.py: o usuário informa o valor da ação, e o programa usa a função anterior para dizer se deve comprar com cuidado ou se a ação está barata.
+ATV4.py → Verificação de maioridade
 
-A4 = Recebe a idade de uma pessoa e retorna:
+ATV5.py → Cálculo e classificação de IMC
 
-"Maior de idade" se for 18 anos ou mais.
+ATV6.py → Cálculo de imposto de 15%
 
-"Menor de idade" caso contrário.
-A5 = A primeira função recebe peso e altura, calcula o IMC com a fórmula peso / (altura ** 2) e retorna o valor.
+funcoes_bolsa.py → Função para análise de valor de ação
 
-A segunda função classifica o IMC:
+main.py → Entrada de valor da ação e função de análise
+
+IMC_F.py → Funções para cálculo e classificação de IMC
+
+IMC_main.py → Recebe peso e altura do usuário e classifica o IMC
+
+Try_Except/
+
+TE1.py → Divisão com tratamento de exceções
+
+TE2.py → Divisão com tratamento de exceções
+
+TE3.py → Divisão de 10 por número com tratamento de exceções
+
+divisao.py → Função de divisão com tratamento de exceções
+
+TE4.py → Função de divisão com tratamento de exceções e validação de entrada
+
+Descrição dos Exercícios
+
+ATV1.py: Recebe e-mail e senha como parâmetros e retorna True se ambos forem iguais a 'admin'. Caso contrário, retorna False.
+
+ATV2.py: Calcula 10% de desconto sobre um valor informado pelo usuário.
+
+ATV3.py:
+
+funcoes_bolsa.py: Função que verifica se o valor de uma ação está caro (> 150.99) ou barato.
+
+main.py: Recebe valor da ação do usuário e utiliza a função de análise.
+
+ATV4.py: Verifica se a idade informada corresponde à maioridade.
+
+Retorna "Maior de idade" se ≥ 18 anos.
+
+Retorna "Menor de idade" caso contrário.
+
+ATV5.py:
+
+IMC_F.py: Funções para cálculo e classificação do IMC.
+
+IMC_main.py: Recebe peso e altura do usuário, calcula e classifica o IMC.
 
 Menor que 18.5 → “Abaixo do peso”
 
@@ -29,26 +62,33 @@ Entre 18.5 e 24.9 → “Peso normal”
 
 25 ou mais → “Acima do peso”
 
-A6 = Recebe o preço de um produto e adiciona 15% de imposto, retornando o valor final com imposto incluído.
+ATV6.py: Aplica imposto de 15% sobre um valor informado.
 
-TE1 = Este código solicita ao usuário dois números e realiza a divisão entre eles. Ele utiliza estruturas try-except para lidar com dois tipos de erro:
+Try Except:
 
-ValueError: caso o usuário insira algo que não seja um número (ex: texto).
+TE1.py:
+Solicita dois números, tratando entradas inválidas e divisão por zero.
 
-ZeroDivisionError: caso o segundo número seja zero, o que causaria erro de divisão.
+ValueError: se o usuário digitar texto.
 
-TE2 = Este código solicita ao usuário dois números e realiza a divisão entre eles. Ele utiliza estruturas try...except para lidar com dois tipos de erro:
+ZeroDivisionError: se o segundo número for zero.
 
-ValueError: ocorre quando o usuário insere algo que não é um número (por exemplo, texto).
+TE2.py:
+Idêntico ao TE1, com mesmo tratamento de exceções.
 
-ZeroDivisionError: ocorre quando o segundo número (o divisor) é zero, o que geraria um erro de divisão por zero.
+TE3.py:
+Realiza divisão de 10 por um número inteiro informado.
 
-TE3 = Este código solicita ao usuário que digite um número inteiro e realiza a divisão de 10 por esse número. Ele trata separadamente dois tipos de erro usando try...except:
+ValueError: entrada inválida.
 
-ValueError: ocorre quando o usuário insere algo que não é um número inteiro.
+ZeroDivisionError: número igual a zero.
 
-ZeroDivisionError: ocorre quando o número digitado é zero, o que causaria uma divisão por zero.
+divisao.py + TE4.py:
 
-TE4 = Este código define uma função dividir(a, b) em um módulo separado (divisao.py) que retorna o resultado da divisão entre dois números. A função trata internamente o erro de divisão por zero com try...except e retorna uma mensagem de erro apropriada se isso ocorrer.
+divisao.py: Define a função dividir(a, b) com tratamento interno de divisão por zero.
 
-O arquivo main.py realiza a entrada dos dados do usuário, valida os números e utiliza a função dividir para apresentar o resultado.
+TE4.py: Entrada de dados, validação e chamada da função dividir.
+
+Autor
+
+Felipe Torres
